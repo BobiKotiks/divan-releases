@@ -1,7 +1,7 @@
 {
-  "notes": "Обновления проходят плавно, без рывка",
-  "sha256": "57b52ab1f37ecc11cb61c8ebb1e6cfcaaa87fbf121245d68fb1f29300b46e331",
-  "size": 18353664,
-  "url": "bin/divan-0.1.3.exe",
-  "version": "0.1.3"
+  "notes": "Открывается кнопкой Xbox, даже если закрыт",
+  "sha256": "4027d6f9125786cd262bd8e036f4bbfd38ca5b8af307b6702cac813f186e8bf9",
+  "size": 18368000,
+  "url": "bin/divan-0.1.5.exe",
+  "version": "0.1.5"
 }
