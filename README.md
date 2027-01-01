@@ -1,6 +1,6 @@
 # Диван
 
-**[Скачать версию 0.1.5](https://github.com/BobiKotiks/divan-releases/raw/main/Divan.zip)**
+**[Скачать версию 0.1.6](https://github.com/BobiKotiks/divan-releases/raw/main/Divan.zip)**
 
 Превращает Windows-компьютер у телевизора в консоль: игры, меню и программы с геймпада.
 
