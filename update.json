@@ -1,7 +1,7 @@
 {
-  "notes": "Вкладка Steam: все купленные игры, установка с геймпада, магазин в Big Picture",
-  "sha256": "57a481f5fb35f05abf4451fab03bef441fdfb62d31cdd8aae6dead770e94dde9",
-  "size": 18507776,
-  "url": "bin/divan-0.1.8.exe",
-  "version": "0.1.8"
+  "notes": "Настройки разложены по разделам, меню стали короче",
+  "sha256": "b8c4d7bacd3992ba52256059f366345f60690da4919b017f1679aea1feeef77d",
+  "size": 18531328,
+  "url": "bin/divan-0.1.9.exe",
+  "version": "0.1.9"
 }
