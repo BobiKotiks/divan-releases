@@ -1,6 +1,6 @@
 # Divan
 
-**[Download version 0.1.18](https://github.com/BobiKotiks/divan-releases/raw/main/Divan.zip)**
+**[Download version 0.1.19](https://github.com/BobiKotiks/divan-releases/raw/main/Divan.zip)**
 
 Turns a Windows PC next to your TV into a console. Games, videos, the browser and Windows itself, all from a gamepad.
 
@@ -34,7 +34,7 @@ the game is paused. Online games and games with anti-cheat keep running. If Diva
 **X → More → Launch → Pause while the menu is open**. If one game has two launchers, go to
 **X → More → Start with**.
 
-**Steam.** All the games you own, including the ones you haven't installed. Install them with the gamepad and watch the progress on the
+**Steam.** All the games you own, including the ones you haven't installed. Press **Y** to search both your library and the Steam store, with prices and discounts. Install them with the gamepad and watch the progress on the
 tile. The store opens in Steam's Big Picture.
 
 **Videos.** Divan looks in your Videos and Downloads folders, and you can add more with **Menu**. Get

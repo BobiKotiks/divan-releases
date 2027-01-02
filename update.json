@@ -1,7 +1,7 @@
 {
-  "notes": "Exit Divan is now easy to find: in the Menu and under Power",
-  "sha256": "394ca942d15aaa3baf4798b9b2abb0df2e6268047f783a8d329eb4601cbf5d8e",
-  "size": 18828800,
-  "url": "bin/divan-0.1.18.exe",
-  "version": "0.1.18"
+  "notes": "Search the Steam store from the Steam tab: press Y to see prices, discounts and free games",
+  "sha256": "9439c4f1a02507bc5f74cdaae8fa86552f8eae4521dfb75e9b272c82112193c1",
+  "size": 18893312,
+  "url": "bin/divan-0.1.19.exe",
+  "version": "0.1.19"
 }
