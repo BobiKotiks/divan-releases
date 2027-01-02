@@ -1,7 +1,7 @@
 {
-  "notes": "Клавиатура не открывается сама, на ней есть копирование и вставка",
-  "sha256": "c0e675727aa8ddf747b298d88cf25a069bd1dad81b70003333112d5e8d0265d9",
-  "size": 18750976,
-  "url": "bin/divan-0.1.15.exe",
-  "version": "0.1.15"
+  "notes": "Divan now speaks English. Russian is in Settings → System",
+  "sha256": "8fcc3a74a3bcc81d7c85518f4aac0fe72d2263f8a025ed0db578228adaa8dcf0",
+  "size": 18798080,
+  "url": "bin/divan-0.1.16.exe",
+  "version": "0.1.16"
 }

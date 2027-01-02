@@ -1,41 +1,66 @@
-# Диван
+# Divan
 
-**[Скачать версию 0.1.15](https://github.com/BobiKotiks/divan-releases/raw/main/Divan.zip)**
+**[Download version 0.1.16](https://github.com/BobiKotiks/divan-releases/raw/main/Divan.zip)**
 
-Превращает Windows-компьютер у телевизора в консоль: игры, меню и программы с геймпада.
+Turns a Windows PC next to your TV into a console. Games, videos, the browser and Windows itself, all from a gamepad.
 
-**Как поставить**
+## Install
 
-1. Распакуй папку туда, где она останется: например, в «Документы». Не в Program Files, иначе не сможет обновляться.
-2. Запусти `divan.exe`. Windows предупредит о неизвестном издателе: «Подробнее» → «Выполнить в любом случае».
-   Так бывает со всеми программами без платной подписи.
-3. Игры из Steam, Epic, Battle.net, EA, Ubisoft, GOG и Xbox появятся сами. Остальное добавляется кнопкой **Y**.
+1. Unzip the folder where it will stay, for example in Documents. Avoid Program Files, or Divan won't be able to update itself.
+2. Run `divan.exe`. Windows will warn about an unknown publisher: choose **More info → Run anyway**. Divan doesn't have a paid
+   signing certificate yet, so Windows doesn't recognise it.
+3. Installed games from Steam, Epic, Battle.net, EA, Ubisoft, GOG and Xbox appear by themselves. Press **Y** to add anything else.
 
-**Кнопки**
+Divan is in English by default. Russian is in **Settings → System → Language**.
 
-- **A** — играть, **X** — настроить игру, **Y** — добавить, **Меню** — настройки, питание и открытые окна.
-- В браузере и программах: зажми **A** и веди стиком, чтобы выделить текст, потом **Меню → A** копирует, **Меню → X** вставляет.
-  Клавиатура открывается на **Y**, на ней тоже есть «Копировать» и «Вставить».
-- Два лаунчера у одной игры: **X → Ещё → Чем запускать**. Плитка останется одна.
-- **RB** — вкладка Steam: все купленные игры, установка и магазин. **LB** — назад на главную.
-- Ещё раз **RB** — вкладка «Видео»: файлы из папок «Видео» и «Загрузки», другие папки добавляются через **Меню**. Лучше всего с плеером
-  [VLC](https://www.videolan.org/vlc/): работают пауза, перемотка, субтитры и продолжение с того же места.
-- **Кнопка Xbox** — меню поверх игры. Обычная игра при этом встаёт на паузу.
-- Если кнопки Xbox нет, держи **View + Меню**.
-- **Кнопка Xbox открывает и закрытый «Диван».** Для этого в фоне работает маленький помощник `divan-button.exe`, он стартует
-  вместе с Windows. Отключить: «Настройки → Геймпад → Кнопка Xbox запускает „Диван“».
+## Controls
 
-**Пауза надолго.** «Питание → Погасить экран»: вернёт любая кнопка геймпада, компьютер при этом работает.
-«Питание → Сон»: компьютер спит, но будит его не каждый геймпад, обычно клавиатура, мышь или кнопка на корпусе.
+| Button | What it does |
+|---|---|
+| **A** | Play or select |
+| **B** | Back |
+| **X** | Options for the selected game |
+| **Y** | Add a game, an app or a website |
+| **Menu** | Settings, power and open windows |
+| **LB / RB** | Switch between Home, Steam and Videos |
+| **Xbox button** | Divan's menu over any game. Also opens Divan when it's closed |
 
-**Обновления** ставятся сами, когда «Диван» открыт на главном экране и его две минуты не трогают.
-Отключить: «Настройки → Система → Обновляться самому». Если новая версия не запустится, вернётся прежняя.
-После первого запуска новой версии «Диван» может один раз сам перезапуститься, это нормально.
+No Xbox button? Hold **View + Menu**.
 
-**Как удалить:** в «Настройках» выключи «Автозапуск» (раздел «Запуск и сон») и «Кнопка Xbox запускает „Диван“» («Геймпад»), потом нажми
-«Закрыть „Диван“» («Система») и удали папку.
+## What you can do
 
-**Если что-то сломалось,** пришли файлы `divan.log`, `divan.old.log` и `crash.log` из папки «Дивана» и напиши, что делал.
-В журнале видны названия твоих игр и окон, а также текст из окон лаунчеров. Посмотри, нет ли там лишнего.
+**Games.** Press A and Divan opens the launcher, presses Play for you and keeps the launcher out of sight. While the menu is open,
+the game is paused. Online games and games with anti-cheat keep running. If one game has two launchers, go to
+**X → More → Start with**.
 
-Сохраняйся почаще: пауза и сон ещё проверяются.
+**Steam.** All the games you own, including the ones you haven't installed. Install them with the gamepad and watch the progress on the
+tile. The store opens in Steam's Big Picture.
+
+**Videos.** Divan looks in your Videos and Downloads folders, and you can add more with **Menu**. Get
+[VLC](https://www.videolan.org/vlc/) for pause, seeking, subtitles and resuming where you stopped.
+
+**Browser and apps.** The left stick moves the cursor and A clicks. **Y** opens the keyboard. To copy text, hold **A** and drag over it, then
+press **Menu** and **A**.
+
+## Taking a break
+
+- **Power → Turn off the screen**: the PC keeps running and any gamepad button brings the picture back.
+- **Power → Sleep**: the PC sleeps. Not every gamepad can wake it, so you may need the keyboard, the mouse or the power button.
+
+Save your game before either one. Pausing and sleep are still being tested.
+
+## Updates
+
+Divan updates itself when it's on the home screen and hasn't been touched for two minutes. If a new version doesn't start, the previous one
+comes back. To turn this off, go to **Settings → System → Automatic updates**.
+
+## Uninstall
+
+1. Turn off **Settings → Startup and sleep → Start with Windows**.
+2. Turn off **Settings → Gamepad → Xbox button starts Divan**. This removes the small background helper, `divan-button.exe`.
+3. Choose **Settings → System → Exit Divan** and delete the folder.
+
+## Something broke?
+
+Send `divan.log`, `divan.old.log` and `crash.log` from Divan's folder and say what you were doing. The logs are in Russian and contain the
+names of your games and windows, and text from launcher windows, so check them for anything private first.
