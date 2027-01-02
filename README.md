@@ -1,6 +1,6 @@
 # Divan
 
-**[Download version 0.1.19](https://github.com/BobiKotiks/divan-releases/raw/main/Divan.zip)**
+**[Download version 0.1.20](https://github.com/BobiKotiks/divan-releases/raw/main/Divan.zip)**
 
 Turns a Windows PC next to your TV into a console. Games, videos, the browser and Windows itself, all from a gamepad.
 
@@ -30,9 +30,13 @@ No such button? Hold **View + Menu**.
 ## What you can do
 
 **Games.** Press A and Divan opens the launcher, presses Play for you and keeps the launcher out of sight. While the menu is open,
-the game is paused. Online games and games with anti-cheat keep running. If Divan isn't sure, it asks once. To change the answer, go to
+the game is paused. Online games and games with anti-cheat keep running. To keep a game running, go to
 **X → More → Launch → Pause while the menu is open**. If one game has two launchers, go to
 **X → More → Start with**.
+
+**Notifications.** Messages from your apps show up as a small card in the corner, even over a game, and collect under the bell in the
+menu. Press the Xbox button while a card is visible to open the list. Windows pop-ups stay quiet while Divan is open and come back when you
+exit. Choose what each app may show, or turn it all off, in **Settings → Notifications**. Texts never leave your PC and aren't logged.
 
 **Steam.** All the games you own, including the ones you haven't installed. Press **Y** to search both your library and the Steam store, with prices and discounts. Install them with the gamepad and watch the progress on the
 tile. The store opens in Steam's Big Picture.

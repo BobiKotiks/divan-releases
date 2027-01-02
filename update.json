@@ -1,7 +1,7 @@
 {
-  "notes": "Search the Steam store from the Steam tab: press Y to see prices, discounts and free games",
-  "sha256": "9439c4f1a02507bc5f74cdaae8fa86552f8eae4521dfb75e9b272c82112193c1",
-  "size": 18893312,
-  "url": "bin/divan-0.1.19.exe",
-  "version": "0.1.19"
+  "notes": "Notification center: cards over the game and a list under the bell. Every game now pauses under the menu, no questions asked",
+  "sha256": "8e020709b87efd12cbcc4024a7a895881b2220f765c8b3aaadc45330438d1689",
+  "size": 19020288,
+  "url": "bin/divan-0.1.20.exe",
+  "version": "0.1.20"
 }
