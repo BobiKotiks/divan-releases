@@ -1,6 +1,6 @@
 # Divan
 
-**[Download version 0.1.17](https://github.com/BobiKotiks/divan-releases/raw/main/Divan.zip)**
+**[Download version 0.1.18](https://github.com/BobiKotiks/divan-releases/raw/main/Divan.zip)**
 
 Turns a Windows PC next to your TV into a console. Games, videos, the browser and Windows itself, all from a gamepad.
 
@@ -59,7 +59,7 @@ comes back. To turn this off, go to **Settings → System → Automatic updates*
 
 1. Turn off **Settings → Startup and sleep → Start with Windows**.
 2. Turn off **Settings → Gamepad → Xbox or PS button starts Divan**. This removes the small background helper, `divan-button.exe`.
-3. Choose **Settings → System → Exit Divan** and delete the folder.
+3. Press **Menu**, choose **Exit Divan** and delete the folder.
 
 ## Something broke?
 

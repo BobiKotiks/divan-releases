@@ -1,7 +1,7 @@
 {
-  "notes": "Сетевые игры не ставятся на паузу, кнопка PS открывает меню",
-  "sha256": "775b1da371975b1bdee10357faf73863df1f2c93dbfcaf27c7afdd1a1ae0df4f",
-  "size": 18826752,
-  "url": "bin/divan-0.1.17.exe",
-  "version": "0.1.17"
+  "notes": "Exit Divan is now easy to find: in the Menu and under Power",
+  "sha256": "394ca942d15aaa3baf4798b9b2abb0df2e6268047f783a8d329eb4601cbf5d8e",
+  "size": 18828800,
+  "url": "bin/divan-0.1.18.exe",
+  "version": "0.1.18"
 }
