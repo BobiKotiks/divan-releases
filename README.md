@@ -1,6 +1,6 @@
 # Divan
 
-**[Download version 0.1.16](https://github.com/BobiKotiks/divan-releases/raw/main/Divan.zip)**
+**[Download version 0.1.17](https://github.com/BobiKotiks/divan-releases/raw/main/Divan.zip)**
 
 Turns a Windows PC next to your TV into a console. Games, videos, the browser and Windows itself, all from a gamepad.
 
@@ -23,14 +23,15 @@ Divan is in English by default. Russian is in **Settings → System → Language
 | **Y** | Add a game, an app or a website |
 | **Menu** | Settings, power and open windows |
 | **LB / RB** | Switch between Home, Steam and Videos |
-| **Xbox button** | Divan's menu over any game. Also opens Divan when it's closed |
+| **Xbox or PS button** | Divan's menu over any game. Also opens Divan when it's closed |
 
-No Xbox button? Hold **View + Menu**.
+No such button? Hold **View + Menu**.
 
 ## What you can do
 
 **Games.** Press A and Divan opens the launcher, presses Play for you and keeps the launcher out of sight. While the menu is open,
-the game is paused. Online games and games with anti-cheat keep running. If one game has two launchers, go to
+the game is paused. Online games and games with anti-cheat keep running. If Divan isn't sure, it asks once. To change the answer, go to
+**X → More → Launch → Pause while the menu is open**. If one game has two launchers, go to
 **X → More → Start with**.
 
 **Steam.** All the games you own, including the ones you haven't installed. Install them with the gamepad and watch the progress on the
@@ -57,7 +58,7 @@ comes back. To turn this off, go to **Settings → System → Automatic updates*
 ## Uninstall
 
 1. Turn off **Settings → Startup and sleep → Start with Windows**.
-2. Turn off **Settings → Gamepad → Xbox button starts Divan**. This removes the small background helper, `divan-button.exe`.
+2. Turn off **Settings → Gamepad → Xbox or PS button starts Divan**. This removes the small background helper, `divan-button.exe`.
 3. Choose **Settings → System → Exit Divan** and delete the folder.
 
 ## Something broke?

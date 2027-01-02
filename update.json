@@ -1,7 +1,7 @@
 {
-  "notes": "Divan now speaks English. Russian is in Settings → System",
-  "sha256": "8fcc3a74a3bcc81d7c85518f4aac0fe72d2263f8a025ed0db578228adaa8dcf0",
-  "size": 18798080,
-  "url": "bin/divan-0.1.16.exe",
-  "version": "0.1.16"
+  "notes": "Сетевые игры не ставятся на паузу, кнопка PS открывает меню",
+  "sha256": "775b1da371975b1bdee10357faf73863df1f2c93dbfcaf27c7afdd1a1ae0df4f",
+  "size": 18826752,
+  "url": "bin/divan-0.1.17.exe",
+  "version": "0.1.17"
 }
