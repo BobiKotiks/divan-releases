@@ -1,7 +1,7 @@
 {
-  "notes": "Не путает вкладку «Играть» с кнопкой, несколько лаунчеров у одной игры",
-  "sha256": "d9f9e3788d7775540caa0309f8ed68cab932ff62f1824b81b97ddc874d2aa88d",
-  "size": 18568192,
-  "url": "bin/divan-0.1.10.exe",
-  "version": "0.1.10"
+  "notes": "Находит «Играть» в Vodka Continued",
+  "sha256": "f05a7b372198c4018e58321c36e0b281b880fa48780e5cd90bde4c96c6a86efe",
+  "size": 18572288,
+  "url": "bin/divan-0.1.11.exe",
+  "version": "0.1.11"
 }
