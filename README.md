@@ -1,6 +1,6 @@
 # Divan
 
-**[Download version 0.1.20](https://github.com/BobiKotiks/divan-releases/raw/main/Divan.zip)**
+**[Download version 0.1.21](https://github.com/BobiKotiks/divan-releases/raw/main/Divan.zip)**
 
 Turns a Windows PC next to your TV into a console. Games, videos, the browser and Windows itself, all from a gamepad.
 
